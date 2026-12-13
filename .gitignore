@@ -5,3 +5,6 @@
 
 # Data directories
 data/
+
+# Cache Directories
+__pycache__/
