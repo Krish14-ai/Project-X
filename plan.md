@@ -91,3 +91,51 @@ agentic-rag/
 
 ---
 
+## Results Table (fill as you go)
+
+| Variant | Faithfulness | Answer Relevancy | Context Precision | Context Recall | Avg Latency |
+|---|---|---|---|---|---|
+| Naive RAG | | | | | |
+| + Hybrid + Rerank | | | | | |
+| + Agentic (grade/rewrite) | | | | | |
+
+---
+
+## Papers (read for notes)
+
+| Paper | Link | Why |
+|---|---|---|
+| RAG (Lewis et al., 2020) | https://arxiv.org/abs/2005.11401 | Foundation |
+| ReAct (Yao et al., 2022) | https://arxiv.org/abs/2210.03629 | Agent reasoning + tool use |
+| Self-RAG (Asai et al., 2023) | https://arxiv.org/abs/2310.11511 | Self-reflective retrieval |
+| Corrective RAG (Yan et al., 2024) | https://arxiv.org/abs/2401.15884 | Grade + rewrite loop |
+| RAGAS (Es et al., 2023) | https://arxiv.org/abs/2309.15217 | Eval metrics |
+
+---
+
+## Weekly Checklist
+
+- [ ] **W1:** Baseline RAG answers with citations
+- [ ] **W2:** Golden set + eval running + hybrid/rerank measured
+- [ ] **W3:** Agentic loop working + traced + evaluated
+- [ ] **W4:** Deployed + README + resume bullet
+
+## Risk Controls
+
+| Risk | Mitigation |
+|---|---|
+| Scope creep | No new features after Day 21 |
+| Falling behind | Days 7, 14, 21, 28 are buffers. Cut reranker or guardrails first |
+| Pre-v1 tutorials | Stick to `create_agent` patterns from LangChain v1 docs |
+| Costs | Small corpus, cache embeddings, cheap model for grading |
+| Eval too weak | Hand-verify at least 20 golden answers |
+
+## Resume Bullet (fill in)
+
+> Built an agentic RAG system (LangChain v1, FastAPI) over **N** documents; hybrid retrieval + reranking and a grade-and-rewrite loop improved faithfulness from **X → Y** on a **N**-question eval set; deployed with Docker at **URL**.
+
+## Daily Log
+
+| Date | Done | Blockers | Next |
+|---|---|---|---|
+| | | | |
