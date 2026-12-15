@@ -12,7 +12,7 @@ for message in st.session_state.messages:
         st.markdown(message["content"])
 
 # 3. Capture new user input
-if prompt := st.chat_input("Ask your AI something...",accept_file="multiple",accept_audio =True):
+if prompt := st.chat_input("Ask your AI anything...",accept_file="multiple",accept_audio =True):
     
     # Display and save user message
     with st.chat_message("user"):
