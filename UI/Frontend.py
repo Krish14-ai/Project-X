@@ -2,7 +2,7 @@ import streamlit as st
 from agents.model import ai_model
 
 st.title("Wecome")
-st.header("Enter your Quires")
+st.header("Your Personilized AI assistant")
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
@@ -12,10 +12,7 @@ for message in st.session_state.messages:
         st.markdown(message["content"])
 
 # 3. Capture new user input
-if prompt := st.chat_input(
-            "Ask your AI something...",
-            accept_file="multiple",
-            accept_audio =True):
+if prompt := st.chat_input("Ask your AI something...",accept_file="multiple",accept_audio =True):
     
     # Display and save user message
     with st.chat_message("user"):
