@@ -1,7 +1,7 @@
 [theme]
 base = "dark"
 primaryColor = "#da694d"              # Warm terracotta/amber buttons & highlights
-backgroundColor = "#cb7b46"           # Warm stone/espresso main background
-secondaryBackgroundColor = "#52423e"  # Warm dark taupe sidebar & chat input
+backgroundColor = "#94552c"           # Warm stone/espresso main background
+secondaryBackgroundColor = "#3e302c"  # Warm dark taupe sidebar & chat input
 textColor = "#F5F5F4"                 # Soft warm off-white text
 font = "sans serif"
