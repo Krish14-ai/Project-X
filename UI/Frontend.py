@@ -1,6 +1,7 @@
 import streamlit as st
 from agents.model import ai_model
 import json
+import os
 
 st.title("Wecome")
 st.header("Your Personilized AI assistant")
@@ -13,7 +14,8 @@ for message in st.session_state.messages:
         st.markdown(message["content"])
 
 # Chat Directory path 
-chat_data_path = r'C:\Users\Krish\Downloads\Project-X\Chat_Data'
+chat_dir = r'C:\Users\Krish\Downloads\Project-X\Chat_Data'
+chat_file_path = os.path.join(chat_dir, "chat_history.json")
 
 # Capture new user input
 if prompt := st.chat_input("Ask your AI anything...",accept_file="multiple",accept_audio =True):
@@ -31,8 +33,8 @@ if prompt := st.chat_input("Ask your AI anything...",accept_file="multiple",acce
         st.markdown(ai_response)
     st.session_state.messages.append({"role": "assistant", "content": ai_response})
     
-    # saving chats data
-    with open(chat_data_path, 'wb',encoding="utf-8") as f :
+    # saving chats data in json format
+    with open(chat_file_path, 'wb',encoding="utf-8") as f :
         json.dump(st.session_state.messages, f, indent= 4)
     
     
