@@ -29,8 +29,8 @@ if prompt := st.chat_input("Ask your AI anything...",accept_file="multiple",acce
     st.session_state.messages.append({"role": "assistant", "content": ai_response})
     
     # saving chats data
-    with open(chat_data_path as 'wb') :
-        
+    with open(chat_data_path, 'wb') as f :
+        f.write(f'user : {prompt}')
     
     
 
