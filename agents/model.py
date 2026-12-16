@@ -15,11 +15,10 @@ def ai_model(message):
     )
     
     model = init_chat_model(
-        model = 'gemini-3-flash-preview',
-        model_provider="google_genai",
-        temperature = 1.5
+        model="llama3.2:3b",
+        model_provider="ollama",
+        temperature=1.5
     )
-    
     parser = StrOutputParser()
     
     chain = prompt | model | parser 

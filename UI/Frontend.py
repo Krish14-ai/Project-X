@@ -34,7 +34,7 @@ if prompt := st.chat_input("Ask your AI anything...",accept_file="multiple",acce
     st.session_state.messages.append({"role": "assistant", "content": ai_response})
     
     # saving chats data in json format
-    with open(chat_file_path, 'wb',encoding="utf-8") as f :
+    with open(chat_file_path, 'w',encoding="utf-8") as f :
         json.dump(st.session_state.messages, f, indent= 4)
     
     
