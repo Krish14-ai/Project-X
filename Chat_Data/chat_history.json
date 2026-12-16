@@ -1,26 +1,10 @@
 [
     {
         "role": "user",
-        "content": "hi"
+        "content": "Help me summarize and organize my notes clearly."
     },
     {
         "role": "assistant",
-        "content": "Hello! I am ready to assist you. Please let me know your request, and I will follow it exactly."
-    },
-    {
-        "role": "user",
-        "content": "how are you ?"
-    },
-    {
-        "role": "assistant",
-        "content": "I'm doing well, thank you for asking! How are you doing today?"
-    },
-    {
-        "role": "user",
-        "content": "what is today's date "
-    },
-    {
-        "role": "assistant",
-        "content": "Today's date is **Tuesday, May 21, 2024**."
+        "content": "To help you summarize and organize your notes effectively, please **paste your text or upload the content below.**\n\nOnce you provide the notes, I will organize them using the following framework:\n\n### 1. The Executive Summary\nA high-level overview (3\u20135 sentences) of the core concepts or the \"big picture.\"\n\n### 2. Thematic Categories\nI will group your information into logical sections with clear headings. This replaces chronological rambling with structured topics.\n\n### 3. Key Takeaways & Bullet Points\nI will distill complex paragraphs into concise, actionable points, highlighting:\n*   **Definitions/Terms** (Bolded)\n*   **Important Dates/Deadlines**\n*   **Action Items** (Specific tasks to complete)\n\n### 4. Q&A or FAQ (Optional)\nIf the notes are for study or a presentation, I can create a \"Summary Question\" section to test your knowledge or prepare you for follow-up questions.\n\n---\n\n**Please provide your notes now, and let me know if you have a specific preference (e.g., \"Make it a one-page study guide\" or \"Format it as a formal meeting minute\").**"
     }
 ]
