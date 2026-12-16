@@ -11,7 +11,10 @@ for message in st.session_state.messages:
     with st.chat_message(message["role"],):
         st.markdown(message["content"])
 
-# 3. Capture new user input
+# Chat Directory path 
+chat_data_path = r'C:\Users\Krish\Downloads\Project-X\Chat_Data'
+
+# Capture new user input
 if prompt := st.chat_input("Ask your AI anything...",accept_file="multiple",accept_audio =True):
     
     # Display and save user message
@@ -24,6 +27,11 @@ if prompt := st.chat_input("Ask your AI anything...",accept_file="multiple",acce
         ai_response = ai_model(prompt)
         st.markdown(ai_response)
     st.session_state.messages.append({"role": "assistant", "content": ai_response})
+    
+    # saving chats data
+    with open(chat_data_path as 'wb') :
+        
+    
     
 
 
