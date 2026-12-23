@@ -4,7 +4,7 @@
 !.env.example
 
 # Data directories
-data/
+Chat_data/
 
 # Cache Directories
 __pycache__/
