@@ -8,3 +8,6 @@ Chat_Data/
 
 # Cache Directories
 __pycache__/
+
+# for data 
+*.txt
