@@ -12,3 +12,6 @@ __pycache__/
 # for data 
 *.txt
 Data_Raw/
+
+## Embedded Docs
+Chroma_Docs/
