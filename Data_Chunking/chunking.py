@@ -26,6 +26,6 @@ def search_docs(query: str, category: Category | None = None) -> str:
 agent = create_agent("groq:openai/gpt-oss-20b", tools=[search_docs])
 
 result = agent.invoke(
-    {"messages": [{"role": "user", "content": "How do I write a C extension?"}]}
+    {"messages": [{"role": "user", "content": "what is python"}]}
 )
 print(result["messages"][-1].content)
