@@ -11,4 +11,4 @@ def search_docs(query: str, category: Category | None = None) -> str:
     hits = store.similarity_search(query, k=5, filter=f)
     return "\n\n".join(f"[{d.metadata['source']}]\n{d.page_content}" for d in hits)
 
-agent = create_agent("<your-model>", tools=[search_docs])
+agent = create_agent("groq:openai/gpt-oss-20b", tools=[search_docs])
