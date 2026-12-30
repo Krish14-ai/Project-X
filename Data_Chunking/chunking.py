@@ -2,7 +2,7 @@ from typing import Literal
 from langchain.tools import tool
 from langchain.agents import create_agent
 
-Category = Literal["c-api", "distributing", "extending", "faq","howto", "installing", "library", ]  # match your folder names
+Category = Literal["c-api", "distributing", "extending", "faq","howto", "installing", "library","reference","tutorial","using", "whatsnew","builtins" ]  # match your folder names
 
 @tool
 def search_docs(query: str, category: Category | None = None) -> str:
