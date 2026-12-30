@@ -1,8 +1,20 @@
 from typing import Literal
 from langchain.tools import tool
 from langchain.agents import create_agent
+from dotenv import load_dotenv
+from langchain_chroma import Chroma
+from langchain_huggingface.embeddings import HuggingFaceEmbeddings
 
+load_dotenv()  # Load environment variables from .env file
 Category = Literal["c-api", "distributing", "extending", "faq","howto", "installing", "library","reference","tutorial","using", "whatsnew","builtins" ]  # match your folder names
+
+
+store = Chroma(
+    embedding_function=HuggingFaceEmbeddings(
+        model_name="sentence-transformers/all-MiniLM-L6-v2"
+    ),
+    persist_directory="chroma_docs",
+)
 
 @tool
 def search_docs(query: str, category: Category | None = None) -> str:
