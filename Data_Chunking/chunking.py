@@ -1,7 +1,14 @@
-from pathlib import Path
-from langchain_community.document_loaders import PyPDFDirectoryLoader
-from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_huggingface import HuggingFaceEmbeddings
-from langchain_chroma import Chroma
+from typing import Literal
+from langchain.tools import tool
+from langchain.agents import create_agent
 
-docs = PyPDFDirectoryLoader("")
+Category = Literal["c-api", "distributing", "extending", "faq","howto", "installing", "library", ]  # match your folder names
+
+@tool
+def search_docs(query: str, category: Category | None = None) -> str:
+    """Search Python docs. Set category only if clearly relevant."""
+    f = {"category": category} if category else None
+    hits = store.similarity_search(query, k=5, filter=f)
+    return "\n\n".join(f"[{d.metadata['source']}]\n{d.page_content}" for d in hits)
+
+agent = create_agent("<your-model>", tools=[search_docs])
