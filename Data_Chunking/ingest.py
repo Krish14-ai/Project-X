@@ -1,8 +1,8 @@
-######################################################
+
 ######################################################
 # Run this code only once or it will create dublicates
 ######################################################
-######################################################
+
 from langchain_core.documents import Document
 from pathlib import Path 
 from langchain_text_splitters import Language, RecursiveCharacterTextSplitter

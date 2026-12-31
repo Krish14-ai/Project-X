@@ -6,7 +6,9 @@ from langchain_chroma import Chroma
 from langchain_huggingface.embeddings import HuggingFaceEmbeddings
 
 load_dotenv()  # Load environment variables from .env file
-Category = Literal["c-api", "distributing", "extending", "faq","howto", "installing", "library","reference","tutorial","using", "whatsnew","builtins" ]  # match your folder names
+
+## Loading all folder names
+Category = Literal["c-api", "distributing", "extending", "faq","howto", "installing", "library","reference","tutorial","using", "whatsnew","builtins" ]  
 
 
 store = Chroma(
